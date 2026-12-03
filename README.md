@@ -2,7 +2,7 @@
 
 # OdairDB — AI Solutions Architect & Design Engineer
 
-**Founder & Tech Lead @ [OK Comunica](https://okcomunica.com.br)** · Contagem/MG, Brasil
+**Founder & Tech Lead @ [OK Comunica®](https://okcomunica.com.br)** *(Marca Registrada no INPI)* · Contagem/MG, Brasil
 
 *Projetando e colocando em produção Máquinas de Vendas Autônomas: aplicações Next.js de alta conversão, CRMs proprietários e agentes de IA integrados ao WhatsApp.*
 
@@ -66,5 +66,5 @@ flowchart LR
 ---
 
 <div align="center">
-  <sub>Construído com foco em performance, conversão e engenharia limpa · <a href="https://okcomunica.com.br">okcomunica.com.br</a></sub>
+  <sub><strong>OK Comunica®</strong> — Marca Registrada no INPI · Construído com foco em performance, conversão e engenharia limpa · <a href="https://okcomunica.com.br">okcomunica.com.br</a></sub>
 </div>
